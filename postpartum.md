@@ -18,7 +18,7 @@ title: "Postpartum Support"
 
 <p><b>Fees:</b>
 
-<br>Daytime: $40/hour + HST (8AM-8PM, 3 hour minimum)
+<br>Daytime: $40/hour + HST (8AM-7PM, 4 hour minimum)
 <br>Overnight: $40/hour + HST (10PM-6PM)
 
 <p><i>I am dedicated to <a href="https://birthscience.ca/accessibility">accessible doula care</a> for everyone. If you would benefit from sliding scale fees, please contact me.</i></p>
